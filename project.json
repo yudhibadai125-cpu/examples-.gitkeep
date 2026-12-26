@@ -1,0 +1,17 @@
+{
+  "title": "Demo Lula",
+  "width": 854,
+  "height": 480,
+  "fps": 24,
+  "scenes": [
+    {
+      "image": "images/scene_01.jpg",
+      "duration": 3
+    },
+    {
+      "image": "images/scene_02.jpg",
+      "duration": 3
+    }
+  ],
+  "audio": null
+}
